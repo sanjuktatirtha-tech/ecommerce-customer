@@ -1,1 +1,4 @@
-<?php echo "Hello!"; ?>
+<?php
+header("Location: views/login.php");
+exit();
+?>
